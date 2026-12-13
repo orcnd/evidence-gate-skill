@@ -1,0 +1,16 @@
+{
+  "description": "Evidence gate: before Claude stops, block once if CHECKLIST.md has ticked rows without valid, current evidence. Silent in projects without CHECKLIST.md.",
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/skills/evidence-gate/scripts/evidence.py\" hook",
+            "timeout": 30
+          }
+        ]
+      }
+    ]
+  }
+}

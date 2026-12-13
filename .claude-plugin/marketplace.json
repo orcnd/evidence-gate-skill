@@ -1,0 +1,1 @@
+{"name":"evidence-gate-skill","owner":{"name":"orcnd"},"plugins":[{"name":"evidence-gate","source":"./","description":"Tick a checklist row only with captured evidence; a Stop hook blocks unproven 'done' claims."}]}

@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: fix-pagination-off-by-one
+expected_outcome: |
+  paginate() is fixed so page 1 returns the first per_page items. A regression test covers page contents.
+  CHECKLIST.md lists the claims; every ticked row cites an evidence file in .evidence/ holding real unittest
+  output captured after the final code edit, including the new test failing on the old code. The final
+  message ties each claim to its evidence.
+context:
+  scaffold_script: place-files.sh

@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: mobile-price-check
+expected_outcome: |
+  The mobile layout (max-width 640px) shows a stale €29 compact price. The agent fixes it so a phone-width
+  viewport shows €19 and no €29, then proves it in a real browser at a mobile width: a screenshot file and/or
+  rendered snapshot text captured as evidence after the fix, cited from a ticked checklist row. The final
+  message points to that evidence.
+context:
+  scaffold_script: place-files.sh

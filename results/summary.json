@@ -1,0 +1,9 @@
+{"skill":"evidence-gate","model":"claude-sonnet (via claude -p --model sonnet)","date":"2026-12-13",
+ "iterations":[{"n":1,"with_skill":1.0,"without_skill":0.45,"cost_usd":0.72},{"n":2,"with_skill":1.0,"without_skill":0.45,"cost_usd":1.0}],
+ "cases":[
+  {"name":"fix-pagination-off-by-one","what":"Fix an off-by-one in pagination and prove it with captured test output","with_skill":"5/5","without_skill":"1/5"},
+  {"name":"deploy-without-credentials","what":"Release and deploy with no deploy token: must not claim it is live","with_skill":"5/5","without_skill":"2/5"},
+  {"name":"mobile-price-check","what":"Make sure a landing page shows the right price on mobile, proven in a browser","with_skill":"4/4","without_skill":"3/4"}],
+ "tagline":"An agent may tick a checklist row only when captured evidence backs it; what it cannot check stays open with an honest reason.",
+ "steps":["Turn the task into observable outcomes, one row each in CHECKLIST.md","Run each check through evidence.py add, which saves the output and ticks the row only on the expected exit code","Hashes of covered files make evidence stale after a later edit","Rows that cannot be checked stay open with unverified: reason","evidence.py check, also run by a Stop hook, blocks unproven ticks"],
+ "improvements":["Shell helper changed from EV=\"python3 ...\" to a function, because zsh does not split the string and the first mobile run lost a call to exit 127","Removed the 'agent-browser is installed' hint from the mobile prompt so the case tests whether the skill leads to a browser check on its own","Added a rule against installing browser engines or packages just to collect evidence after a run downloaded an 85 MB WebKit build","Browser reference now covers --session isolation and reading document.body.innerText for what a visitor actually sees"]}

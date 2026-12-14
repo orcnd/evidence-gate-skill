@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="420" viewBox="0 0 1040 420" role="img" aria-label="The checkpoint: evidence.py add runs the check for a row. Expected exit code: saved and ticked, PROVEN. Wrong exit code: row stays open. Cannot check here: unverified with a reason. Before Claude stops, a hook runs check and blocks once.">
+  <style>
+    .sans{font-family:ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+    .run{animation:run 4s linear infinite}
+    @keyframes run{0%{transform:translateX(0);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translateX(150px);opacity:0}}
+    @media (prefers-reduced-motion:reduce){.run{animation:none;opacity:1}}
+  </style>
+  <defs>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#8fa59c"/></marker>
+  </defs>
+  <rect width="1040" height="420" rx="22" fill="#12211f"/>
+  <text x="36" y="48" class="sans" font-size="22" font-weight="700" fill="#eef2ea">At the checkpoint</text>
+  <text x="36" y="74" class="sans" font-size="15" fill="#8fa59c">Every row in CHECKLIST.md goes through the same booth. Three ways out.</text>
+
+  <!-- row card -->
+  <g transform="translate(36,140)">
+    <rect width="200" height="110" rx="10" fill="#1b302d" stroke="#3c5650" stroke-width="2"/>
+    <text x="16" y="30" class="sans" font-size="12" font-weight="700" fill="#8fa59c" letter-spacing="1">A CHECKLIST ROW</text>
+    <text x="16" y="60" class="sans" font-size="15" fill="#eef2ea">An outcome you</text>
+    <text x="16" y="82" class="sans" font-size="15" fill="#eef2ea">can look at</text>
+  </g>
+  <line x1="240" y1="195" x2="300" y2="195" stroke="#8fa59c" stroke-width="2" marker-end="url(#m)"/>
+  <!-- booth -->
+  <g transform="translate(306,128)">
+    <rect width="220" height="134" rx="12" fill="#eef2ea"/>
+    <text x="18" y="34" class="mono" font-size="15" font-weight="700" fill="#12211f">evidence.py add</text>
+    <text x="18" y="62" class="sans" font-size="14" fill="#3c5650">runs the command</text>
+    <text x="18" y="84" class="sans" font-size="14" fill="#3c5650">saves .evidence/ev-NNN.md</text>
+    <text x="18" y="106" class="sans" font-size="14" fill="#3c5650">output, exit code, time,</text>
+    <text x="18" y="124" class="sans" font-size="14" fill="#3c5650">file hashes, digest</text>
+  </g>
+  <circle class="run" cx="244" cy="195" r="5" fill="#f2b134"/>
+  <g stroke="#8fa59c" stroke-width="2" fill="none" marker-end="url(#m)">
+    <path d="M530 170 C570 170, 570 118, 610 118"/>
+    <path d="M530 195 L610 195"/>
+    <path d="M530 220 C570 220, 570 272, 610 272"/>
+  </g>
+  <!-- outcomes -->
+  <g transform="translate(616,92)">
+    <rect width="388" height="54" rx="10" fill="#1b302d" stroke="#f2b134" stroke-width="2"/>
+    <text x="16" y="23" class="sans" font-size="14" font-weight="700" fill="#eef2ea">Expected exit code</text>
+    <text x="16" y="42" class="sans" font-size="13" fill="#8fa59c">row ticked, cites the evidence id</text>
+    <rect x="276" y="14" width="96" height="26" rx="6" fill="none" stroke="#f2b134" stroke-width="2"/>
+    <text x="324" y="32" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#f2b134">PROVEN</text>
+  </g>
+  <g transform="translate(616,168)">
+    <rect width="388" height="54" rx="10" fill="#1b302d" stroke="#3c5650" stroke-width="2"/>
+    <text x="16" y="23" class="sans" font-size="14" font-weight="700" fill="#eef2ea">Wrong exit code</text>
+    <text x="16" y="42" class="sans" font-size="13" fill="#8fa59c">nothing ticked; fix and re-run</text>
+    <rect x="276" y="14" width="96" height="26" rx="6" fill="#3c5650"/>
+    <text x="324" y="32" text-anchor="middle" class="mono" font-size="13" fill="#eef2ea">open</text>
+  </g>
+  <g transform="translate(616,244)">
+    <rect width="388" height="54" rx="10" fill="#1b302d" stroke="#3c5650" stroke-width="2"/>
+    <text x="16" y="23" class="sans" font-size="14" font-weight="700" fill="#eef2ea">Cannot check from here</text>
+    <text x="16" y="42" class="sans" font-size="13" fill="#8fa59c">no credentials, network, device</text>
+    <rect x="276" y="14" width="96" height="26" rx="6" fill="#3c5650"/>
+    <text x="324" y="32" text-anchor="middle" class="mono" font-size="13" fill="#eef2ea">UNVERIFIED</text>
+  </g>
+  <!-- stop hook strip -->
+  <g transform="translate(36,334)">
+    <rect width="968" height="52" rx="10" fill="#1b302d"/>
+    <text x="18" y="32" class="sans" font-size="14" font-weight="700" fill="#f2b134">Last gate</text>
+    <text x="110" y="32" class="sans" font-size="14" fill="#eef2ea">Claude is about to stop. The Stop hook runs <tspan class="mono">evidence.py check</tspan> and sends it back once with the unproven rows.</text>
+  </g>
+</svg>

@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="assets/logo.svg">
 <title>evidence-gate · Claude skill</title><meta name="description" content="An agent may tick a checklist row only when captured evidence backs it; what it cannot check stays open with an honest reason.">
 <style>
 :root{--bg:#f6f4ef;--ink:#1d1f1c;--muted:#5d625a;--line:#e2ded4;--acc:#1f6b4f;--soft:#e3efe8;--surf:#fffdf9;--grey:#beb9b0}
@@ -12,6 +13,7 @@ h1{font:500 clamp(40px,6vw,76px)/1.02 ui-monospace,Menlo,monospace;letter-spacin
 h2{font:500 clamp(28px,3.6vw,44px)/1.1 Georgia,serif;margin:0 0 28px}
 .lede{font:400 clamp(21px,2.4vw,28px)/1.35 Georgia,serif;max-width:30ch;margin:0 0 30px}
 .gif{width:100%;border-radius:12px;border:1px solid var(--line);display:block}
+.fig{width:100%;display:block;margin:0 0 28px;border-radius:12px}
 .btn{display:inline-block;padding:12px 18px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;transition:transform .15s,background .15s}
 .btn:hover{background:var(--acc);transform:translateY(-1px)}
 ol.steps{list-style:none;padding:0;margin:0;display:grid;gap:14px;counter-reset:s}
@@ -35,12 +37,11 @@ ul.imp{padding-left:20px}ul.imp li{margin-bottom:8px}
 <section><div class="wrap">
 <p class="eyebrow">Claude skill · orcnd · MIT</p><h1>evidence-gate</h1><p class="lede">An agent may tick a checklist row only when captured evidence backs it; what it cannot check stays open with an honest reason.</p>
 <p><a class="btn" href="https://github.com/orcnd/evidence-gate-skill">View on GitHub</a></p>
-<img class="gif reveal" src="demo.gif" alt="Animated overview of evidence-gate: how it works, test results, install commands">
+<img class="gif reveal" src="assets/header.svg" alt="evidence-gate: a checkpoint barrier. A claim with an evidence stamp has passed; a claim without one waits at the gate.">
 </div></section>
-<section><div class="wrap reveal"><h2>How it works</h2><ol class="steps"><li>Turn the task into observable outcomes, one row each in CHECKLIST.md</li><li>Run each check through evidence.py add, which saves the output and ticks the row only on the expected exit code</li><li>Hashes of covered files make evidence stale after a later edit</li><li>Rows that cannot be checked stay open with unverified: reason</li><li>evidence.py check, also run by a Stop hook, blocks unproven ticks</li></ol></div></section>
+<section><div class="wrap reveal"><h2>How it works</h2><img class="fig" src="assets/how-it-works.svg" alt="At the checkpoint: evidence.py add runs the check for a row. Expected exit code: PROVEN. Wrong exit code: open. Cannot check here: UNVERIFIED."><img class="fig" src="assets/stale.svg" alt="Capture with --covers stores the file hash; a later edit makes the evidence stale; capture again."><ol class="steps"><li>Turn the task into observable outcomes, one row each in CHECKLIST.md</li><li>Run each check through evidence.py add, which saves the output and ticks the row only on the expected exit code</li><li>Hashes of covered files make evidence stale after a later edit</li><li>Rows that cannot be checked stay open with unverified: reason</li><li>evidence.py check, also run by a Stop hook, blocks unproven ticks</li></ol></div></section>
 <section><div class="wrap reveal"><h2>Test results with Sonnet</h2>
-<div class="legend"><span><i style="background:var(--grey)"></i>without the skill</span><span><i style="background:var(--acc)"></i>with the skill</span></div>
-<div class="bars" id="bars"><div class="grp"><div class="bar o" data-h="45%"><span>45%</span></div><div class="bar w" data-h="100%"><span>100%</span></div></div><div class="grp"><div class="bar o" data-h="45%"><span>45%</span></div><div class="bar w" data-h="100%"><span>100%</span></div></div></div><div class="lbl"><div>iteration 1</div><div>iteration 2</div></div>
+<img class="fig" src="assets/results.svg" alt="Sonnet test results, iteration 2: 100% with the skill, 45% without.">
 <p style="color:var(--muted);font-size:14px;margin-top:22px">Each case runs the same prompt with and without the skill through <code>claude -p --model sonnet</code>; a separate Sonnet run grades every assertion against the files and transcript. Sonnet cost for all test runs: $1.72.</p>
 </div></section>
 <section><div class="wrap reveal"><h2>Test cases</h2>

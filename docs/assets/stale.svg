@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="300" viewBox="0 0 1040 300" role="img" aria-label="Stale evidence: evidence captured with --covers stores the file hash. If the file is edited later, check reports the evidence as stale. Capture again after the final edit.">
+  <style>
+    .sans{font-family:ui-sans-serif,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+  </style>
+  <rect width="1040" height="300" rx="22" fill="#12211f"/>
+  <text x="36" y="48" class="sans" font-size="22" font-weight="700" fill="#eef2ea">A stamp expires when the code changes</text>
+  <text x="36" y="74" class="sans" font-size="15" fill="#8fa59c">Evidence from before the last edit proves nothing about the current code.</text>
+  <line x1="80" y1="150" x2="960" y2="150" stroke="#3c5650" stroke-width="4" stroke-linecap="round"/>
+  <!-- 1 -->
+  <circle cx="120" cy="150" r="14" fill="#f2b134"/>
+  <text x="120" y="155" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#12211f">1</text>
+  <text x="56" y="196" class="sans" font-size="15" font-weight="700" fill="#eef2ea">Capture</text>
+  <text x="56" y="218" class="mono" font-size="13" fill="#8fa59c">add --covers</text>
+  <text x="56" y="236" class="mono" font-size="13" fill="#8fa59c">pagination.py</text>
+  <text x="56" y="258" class="sans" font-size="13" fill="#8fa59c">file hash stored</text>
+  <!-- 2 -->
+  <circle cx="370" cy="150" r="14" fill="#eef2ea"/>
+  <text x="370" y="155" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#12211f">2</text>
+  <text x="306" y="196" class="sans" font-size="15" font-weight="700" fill="#eef2ea">Edit the file</text>
+  <text x="306" y="218" class="sans" font-size="13" fill="#8fa59c">pagination.py changes;</text>
+  <text x="306" y="236" class="sans" font-size="13" fill="#8fa59c">its hash no longer matches</text>
+  <!-- 3 -->
+  <circle cx="620" cy="150" r="14" fill="#12211f" stroke="#f2b134" stroke-width="3"/>
+  <text x="620" y="155" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#f2b134">3</text>
+  <text x="556" y="196" class="sans" font-size="15" font-weight="700" fill="#eef2ea">check says stale</text>
+  <text x="556" y="218" class="sans" font-size="13" fill="#8fa59c">the ticked row is</text>
+  <text x="556" y="236" class="mono" font-size="13" fill="#f2b134">UNPROVEN</text>
+  <!-- 4 -->
+  <circle cx="870" cy="150" r="14" fill="#f2b134"/>
+  <text x="870" y="155" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#12211f">4</text>
+  <text x="806" y="196" class="sans" font-size="15" font-weight="700" fill="#eef2ea">Capture again</text>
+  <text x="806" y="218" class="sans" font-size="13" fill="#8fa59c">after the final edit;</text>
+  <text x="806" y="236" class="sans" font-size="13" fill="#8fa59c">the row is proven</text>
+  <!-- stamps on line -->
+  <g transform="translate(160,104) rotate(-8)"><rect width="78" height="28" rx="5" fill="none" stroke="#f2b134" stroke-width="2"/><text x="39" y="19" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#f2b134">ev-003</text></g>
+  <g transform="translate(660,104) rotate(-8)" opacity=".55"><rect width="78" height="28" rx="5" fill="none" stroke="#8fa59c" stroke-width="2" stroke-dasharray="4 3"/><text x="39" y="19" text-anchor="middle" class="mono" font-size="13" fill="#8fa59c">ev-003</text><line x1="-4" y1="30" x2="82" y2="-2" stroke="#8fa59c" stroke-width="2"/></g>
+  <g transform="translate(910,104) rotate(-8)"><rect width="78" height="28" rx="5" fill="none" stroke="#f2b134" stroke-width="2"/><text x="39" y="19" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#f2b134">ev-004</text></g>
+</svg>

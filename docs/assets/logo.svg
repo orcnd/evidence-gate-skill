@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="evidence-gate logo">
+  <rect x="4" y="4" width="120" height="120" rx="26" fill="#12211f"/>
+  <rect x="22" y="40" width="14" height="66" rx="4" fill="#eef2ea"/>
+  <rect x="30" y="58" width="78" height="14" rx="7" fill="#eef2ea"/>
+  <path d="M48 58 h14 l-8 14 h-14 z M76 58 h14 l-8 14 h-14 z" fill="#f2b134"/>
+  <circle cx="86" cy="34" r="16" fill="none" stroke="#f2b134" stroke-width="6"/>
+  <path d="M79 34 l5 5 l9 -10" fill="none" stroke="#f2b134" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="16" y="102" width="26" height="8" rx="4" fill="#3c5650"/>
+</svg>
